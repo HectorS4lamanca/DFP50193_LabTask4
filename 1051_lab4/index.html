@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Bakery Shop</title>
+</head>
+<body background="img/">
+<h1>Bakery Shop</h1>
+
+<form id="addProductForm" action="add_bakery_item.php" method="POST">
+    <label for="itemType">Bakery Item Type:</label>
+    <select id="itemType" name="itemType" required>
+        <option disabled selected value="">--Select Item Type--</option>
+        <option value="Bread">Bread</option>
+        <option value="Cake">Cake</option>
+        <option value="Cookies">Cookies</option>
+        <option value="Pastries">Pastries</option>
+    </select>
+
+    <label for="itemName">Name:</label>
+    <input type="text" id="itemName" name="itemName" required>
+
+    <label for="itemPrice">Price:</label>
+    <input type="number" id="itemPrice" name="itemPrice" step="0.01" min="0" required>
+
+    <center><input type="submit" value="Add Item"></center>
+</form>
+
+<center><button onclick="window.location.href='view_bakery_items.html'">View Bakery Items</button></center>
+
+<script src="scripts.js"></script>
+</body>
+</html>

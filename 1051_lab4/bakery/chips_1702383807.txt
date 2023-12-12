@@ -1,0 +1,3 @@
+Name: chips
+Type: Cookies
+Price: 78
