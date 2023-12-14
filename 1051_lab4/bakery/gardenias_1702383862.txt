@@ -1,3 +1,0 @@
-Name: gardenias
-Type: Pastries
-Price: 12
