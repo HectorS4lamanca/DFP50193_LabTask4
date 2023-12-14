@@ -1,0 +1,5 @@
+Bag Name: wallet
+Category: Men's Fashion
+Color: Yellow
+Quantity: 33
+Price: 12

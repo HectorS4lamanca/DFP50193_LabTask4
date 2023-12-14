@@ -1,0 +1,5 @@
+Bag Name: backpack
+Category: Women's Fashion
+Color: Black
+Quantity: 50
+Price: 121
